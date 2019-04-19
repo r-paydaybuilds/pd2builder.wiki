@@ -2,7 +2,7 @@
 - [x] Skills
 - [x] Perk Decks and Cards
 - [ ] Armor (needs table css and database)
-- [ ] Throwables (needs database)
+- [x] Throwables
 - [x] Deployables
 - [ ] Weapons (everything)
 
